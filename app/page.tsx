@@ -163,8 +163,8 @@ export default function TimeCapsule() {
                                     key={duration.value}
                                     onClick={() => setSelectedDuration(duration.value)}
                                     className={`px-4 py-3 rounded-xl font-semibold transition ${selectedDuration === duration.value
-                                        ? 'bg-purple-500 text-white'
-                                        : 'bg-white/20 text-white hover:bg-white/30'
+                                            ? 'bg-purple-500 text-white'
+                                            : 'bg-white/20 text-white hover:bg-white/30'
                                         }`}
                                 >
                                     {duration.label}
@@ -202,8 +202,8 @@ export default function TimeCapsule() {
                                     <div
                                         key={capsule.id}
                                         className={`backdrop-blur-lg rounded-2xl p-6 border transition ${capsule.isOpen
-                                            ? 'bg-green-500/20 border-green-400/50'
-                                            : 'bg-white/10 border-white/20'
+                                                ? 'bg-green-500/20 border-green-400/50'
+                                                : 'bg-white/10 border-white/20'
                                             }`}
                                     >
                                         <div className="flex items-start justify-between mb-3">
@@ -214,8 +214,8 @@ export default function TimeCapsule() {
                                                     </span>
                                                     <span
                                                         className={`px-3 py-1 rounded-full text-sm font-semibold ${capsule.isOpen
-                                                            ? 'bg-green-500 text-white'
-                                                            : 'bg-purple-500 text-white'
+                                                                ? 'bg-green-500 text-white'
+                                                                : 'bg-purple-500 text-white'
                                                             }`}
                                                     >
                                                         {capsule.isOpen ? 'Opened!' : 'Sealed'}

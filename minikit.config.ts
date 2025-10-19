@@ -18,35 +18,3 @@ const manifest: MiniAppManifest = {
 };
 
 export default manifest;
-
-// ===================================
-// FILE: .env.example
-// ===================================
-# Copy this to.env.local
-NEXT_PUBLIC_APP_URL = https://your-vercel-app.vercel.app
-
-// ===================================
-// FILE: app/layout.tsx
-// ===================================
-import './globals.css'
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
-
-const inter = Inter({ subsets: ['latin'] })
-
-export const metadata: Metadata = {
-    title: 'Time Capsule - Farcaster Mini App',
-    description: 'Send messages to your future self',
-}
-
-export default function RootLayout({
-    children,
-}: {
-    children: React.ReactNode
-}) {
-    return (
-        <html lang= "en" >
-        <body className={ inter.className }> { children } </body>
-            </html>
-  )
-}
